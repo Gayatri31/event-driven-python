@@ -61,7 +61,8 @@ docker compose down
 |--------|----------|
 | `01_basics/` | Producer, Consumer, topics, offsets, consumer groups |
 | `02_json_messages/` | JSON serialization, structured event envelopes, typed payloads |
-| `03_...` | *(coming soon)* |
+| `03_keys_and_partitions/` | Message keys, partition routing, key hashing, offsets, ordering guarantee |
+| `04_...` | *(coming soon)* |
 
 ---
 
@@ -74,6 +75,7 @@ Environment variables are loaded from `.env`:
 | `KAFKA_BOOTSTRAP_SERVERS` | `localhost:9092` | Kafka broker address |
 | `KAFKA_TOPIC` | `learn-events` | Topic used in `01_basics` |
 | `KAFKA_TOPIC_JSON` | `json-events` | Topic used in `02_json_messages` |
+| `KAFKA_TOPIC_KEYED` | `keyed-orders` | Topic used in `03_keys_and_partitions` |
 
 ## Ways to source dynamic Kafka event data:
 | Approach | Tool/Library | Best for |
